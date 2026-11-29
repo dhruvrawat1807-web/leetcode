@@ -460,4 +460,9 @@
 | [0200-number-of-islands](https://github.com/dhruvrawat1807-web/leetcode/tree/master/0200-number-of-islands) |
 | [1020-number-of-enclaves](https://github.com/dhruvrawat1807-web/leetcode/tree/master/1020-number-of-enclaves) |
 | [1254-number-of-closed-islands](https://github.com/dhruvrawat1807-web/leetcode/tree/master/1254-number-of-closed-islands) |
+| [2076-process-restricted-friend-requests](https://github.com/dhruvrawat1807-web/leetcode/tree/master/2076-process-restricted-friend-requests) |
+## Graph Theory
+|  |
+| ------- |
+| [2076-process-restricted-friend-requests](https://github.com/dhruvrawat1807-web/leetcode/tree/master/2076-process-restricted-friend-requests) |
 <!---LeetCode Topics End-->
