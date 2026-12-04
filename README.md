@@ -91,6 +91,7 @@
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/dhruvrawat1807-web/leetcode/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
 | [1278-palindrome-partitioning-iii](https://github.com/dhruvrawat1807-web/leetcode/tree/master/1278-palindrome-partitioning-iii) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/dhruvrawat1807-web/leetcode/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
+| [3884-first-matching-character-from-both-ends](https://github.com/dhruvrawat1807-web/leetcode/tree/master/3884-first-matching-character-from-both-ends) |
 ## Sliding Window
 |  |
 | ------- |
@@ -153,6 +154,7 @@
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/dhruvrawat1807-web/leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [1048-longest-string-chain](https://github.com/dhruvrawat1807-web/leetcode/tree/master/1048-longest-string-chain) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/dhruvrawat1807-web/leetcode/tree/master/1385-find-the-distance-value-between-two-arrays) |
+| [3884-first-matching-character-from-both-ends](https://github.com/dhruvrawat1807-web/leetcode/tree/master/3884-first-matching-character-from-both-ends) |
 ## Sorting
 |  |
 | ------- |
