@@ -42,6 +42,7 @@
 | [1636-sort-array-by-increasing-frequency](https://github.com/dhruvrawat1807-web/leetcode/tree/master/1636-sort-array-by-increasing-frequency) |
 | [1926-nearest-exit-from-entrance-in-maze](https://github.com/dhruvrawat1807-web/leetcode/tree/master/1926-nearest-exit-from-entrance-in-maze) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/dhruvrawat1807-web/leetcode/tree/master/2089-find-target-indices-after-sorting-array) |
+| [2097-valid-arrangement-of-pairs](https://github.com/dhruvrawat1807-web/leetcode/tree/master/2097-valid-arrangement-of-pairs) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/dhruvrawat1807-web/leetcode/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2747-count-zero-request-servers](https://github.com/dhruvrawat1807-web/leetcode/tree/master/2747-count-zero-request-servers) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/dhruvrawat1807-web/leetcode/tree/master/2778-sum-of-squares-of-special-elements) |
@@ -455,6 +456,7 @@
 | [0200-number-of-islands](https://github.com/dhruvrawat1807-web/leetcode/tree/master/0200-number-of-islands) |
 | [1020-number-of-enclaves](https://github.com/dhruvrawat1807-web/leetcode/tree/master/1020-number-of-enclaves) |
 | [1254-number-of-closed-islands](https://github.com/dhruvrawat1807-web/leetcode/tree/master/1254-number-of-closed-islands) |
+| [2097-valid-arrangement-of-pairs](https://github.com/dhruvrawat1807-web/leetcode/tree/master/2097-valid-arrangement-of-pairs) |
 ## Union-Find
 |  |
 | ------- |
@@ -467,4 +469,17 @@
 |  |
 | ------- |
 | [2076-process-restricted-friend-requests](https://github.com/dhruvrawat1807-web/leetcode/tree/master/2076-process-restricted-friend-requests) |
+| [2097-valid-arrangement-of-pairs](https://github.com/dhruvrawat1807-web/leetcode/tree/master/2097-valid-arrangement-of-pairs) |
+## Eulerian Circuit
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/dhruvrawat1807-web/leetcode/tree/master/2097-valid-arrangement-of-pairs) |
+## Eulerian Path
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/dhruvrawat1807-web/leetcode/tree/master/2097-valid-arrangement-of-pairs) |
+## Semi-Eulerian Graph
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/dhruvrawat1807-web/leetcode/tree/master/2097-valid-arrangement-of-pairs) |
 <!---LeetCode Topics End-->
