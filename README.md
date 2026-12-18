@@ -48,6 +48,7 @@
 | [2778-sum-of-squares-of-special-elements](https://github.com/dhruvrawat1807-web/leetcode/tree/master/2778-sum-of-squares-of-special-elements) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/dhruvrawat1807-web/leetcode/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [2916-subarrays-distinct-element-sum-of-squares-ii](https://github.com/dhruvrawat1807-web/leetcode/tree/master/2916-subarrays-distinct-element-sum-of-squares-ii) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/dhruvrawat1807-web/leetcode/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/dhruvrawat1807-web/leetcode/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
 | [3627-maximum-median-sum-of-subsequences-of-size-3](https://github.com/dhruvrawat1807-web/leetcode/tree/master/3627-maximum-median-sum-of-subsequences-of-size-3) |
 | [3693-climbing-stairs-ii](https://github.com/dhruvrawat1807-web/leetcode/tree/master/3693-climbing-stairs-ii) |
@@ -328,6 +329,7 @@
 | [1278-palindrome-partitioning-iii](https://github.com/dhruvrawat1807-web/leetcode/tree/master/1278-palindrome-partitioning-iii) |
 | [1547-minimum-cost-to-cut-a-stick](https://github.com/dhruvrawat1807-web/leetcode/tree/master/1547-minimum-cost-to-cut-a-stick) |
 | [1626-best-team-with-no-conflicts](https://github.com/dhruvrawat1807-web/leetcode/tree/master/1626-best-team-with-no-conflicts) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/dhruvrawat1807-web/leetcode/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3693-climbing-stairs-ii](https://github.com/dhruvrawat1807-web/leetcode/tree/master/3693-climbing-stairs-ii) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/dhruvrawat1807-web/leetcode/tree/master/3882-minimum-xor-path-in-a-grid) |
 ## Manacher
@@ -441,6 +443,7 @@
 |  |
 | ------- |
 | [0410-split-array-largest-sum](https://github.com/dhruvrawat1807-web/leetcode/tree/master/0410-split-array-largest-sum) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/dhruvrawat1807-web/leetcode/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 ## Queue
 |  |
 | ------- |
@@ -486,4 +489,8 @@
 |  |
 | ------- |
 | [2097-valid-arrangement-of-pairs](https://github.com/dhruvrawat1807-web/leetcode/tree/master/2097-valid-arrangement-of-pairs) |
+## Li Chao Tree
+|  |
+| ------- |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/dhruvrawat1807-web/leetcode/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 <!---LeetCode Topics End-->
